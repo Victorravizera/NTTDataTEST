@@ -1,36 +1,25 @@
-1. Instalação
-bash
+# nttdatatest
 
-npm install cypress --save-dev
+Repositório com:
 
+1. **Cypress** — testes front/API (pasta `cypress/`)
+2. **Backend didático** — API de tarefas do zero (pasta [`backend/`](./backend/))
 
+## Backend (comece por aqui se está aprendendo)
 
-2. Execução
-Modo GUI (interativo):
+```bash
+cd backend
+npm install
+npm start    # API em http://localhost:3000
+npm test     # testes Jest + Supertest
+```
 
-bash
-npx cypress open
-Modo CLI (headless):
+Guia completo: [`backend/README.md`](./backend/README.md)
 
-bash
-npx cypress run
+## Cypress
 
-
-
-3. Comandos Úteis
-Teste específico:
-
-bash
-npx cypress run --spec "cypress/e2e/exemplo.cy.js"
-Navegador específico:
-
-bash
-npx cypress run --browser chrome
-Observação:
-
-Relatórios são gerados em /cypress/screenshots e /cypress/videos após execução.
-
-Use --headed para ver a execução mesmo em run.
-
-bash
-npx cypress run --headed
+```bash
+npm install
+npx cypress open   # GUI
+npx cypress run    # headless
+```
